@@ -9,14 +9,14 @@
 
 import { Plugin } from '@nocobase/client-v2';
 
-export class PluginFieldSimpleClientV2 extends Plugin {
+export class PluginRightAlignedClientV2 extends Plugin {
   async load() {
     this.flowEngine.registerModelLoaders({
-      DisplaySimpleFieldModel: {
-        loader: () => import('./models/DisplaySimpleFieldModel'),
+      DisplayRightAlignedModel: {
+        loader: () => import('./models/DisplayRightFieldModel'),
       },
     });
   }
 }
 
-export default PluginFieldSimpleClientV2;
+export default PluginRightAlignedClientV2;

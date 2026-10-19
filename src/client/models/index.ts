@@ -8,8 +8,8 @@
  */
 
 import { ModelConstructor } from '@nocobase/flow-engine';
-import { DisplaySimpleFieldModel } from './SimpleFieldModel';
+import { DisplayRightFieldModel } from './RightFieldModel';
 
 export default {
-  DisplaySimpleFieldModel,
+  DisplayRightFieldModel,
 } as Record<string, ModelConstructor>;
