@@ -2,8 +2,8 @@
   "private": true,
   "name": "@tomix-jp/right-aligned-number",
   "displayName": "right aligned number",
-  "description": "This plugin demonstrates how to use the field simple feature to create a simple field.",
-  "version": "2.2.17d",
+  "description": "right aligned number for Table List.",
+  "version": "2.2.17",
   "main": "dist/server/index.js",
   "peerDependencies": {
     "@nocobase/client": "2.x",
