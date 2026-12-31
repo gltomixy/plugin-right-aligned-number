@@ -66,7 +66,7 @@ export class DisplayRightFieldModel extends ClickableFieldModel {
 }
 
 DisplayRightFieldModel.define({
-  label: tExpr('Right-aligned-Number'),
+  label: tExpr('Right-aligned'),
 });
 
 // 各種数値系および文字列インターフェースにバインド
