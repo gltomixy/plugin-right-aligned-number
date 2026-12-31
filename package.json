@@ -3,7 +3,7 @@
   "name": "@tomix-jp/plugin-right-aligned-number",
   "displayName": "plugin right aligned number",
   "description": "plugin right aligned number for Table List.",
-  "version": "2.2.17",
+  "version": "2.2.0",
   "main": "dist/server/index.js",
   "peerDependencies": {
     "@nocobase/client": "2.x",
