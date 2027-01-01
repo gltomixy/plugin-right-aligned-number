@@ -2,8 +2,9 @@
   "private": true,
   "name": "@tomix-jp/plugin-right-aligned-number",
   "displayName": "plugin right aligned number",
-  "description": "plugin right aligned number for Table List.",
-  "version": "2.2.0",
+  "description": "plugin right-aligned-number for Table List.",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
   "main": "dist/server/index.js",
   "peerDependencies": {
     "@nocobase/client": "2.x",
