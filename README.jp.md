@@ -1,7 +1,7 @@
 # @tomix-jp/plugin-right-aligned-number
 
 NocoBase のテーブルや詳細画面で、数値フィールドを右寄せ表示するためのプラグインです。
-
+Nocobase v2.x に対応
 ## インストール方法
 
 ### 方法1：プラグインマネージャーからアップロード（推奨）
